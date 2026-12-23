@@ -4,7 +4,7 @@
 ! Version: 1.0.0
 ! Homepage: https://github.com/protexdefense/adguard-all-list/
 ! License: Mixed
-! Last modified: 2026-12-10T03:01:19.513Z
+! Last modified: 2026-12-23T20:11:21.159Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.1
 !
